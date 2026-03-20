@@ -1,0 +1,1 @@
+INSERT INTO rooms (name, capacity) VALUES ('Room A', 10), ('Room B', 20), ('Room C', 5), ('Room D', 30), ('Room E', 40), ('Room F', 50), ('Room G', 60);
